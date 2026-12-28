@@ -1,0 +1,48 @@
+Software distributed under the MIT License
+
+three.js and its included addons
+Copyright © 2010-2026 three.js authors
+
+meshoptimizer
+Copyright (C) 2016-2026, by Arseny Kapoulkine (arseny.kapoulkine@gmail.com)
+
+ZzFX
+Copyright (c) 2019 - Frank Force
+
+Trystero
+Copyright (c) 2021 Dan Motzenbecker
+
+noble-secp256k1
+Copyright (c) 2019 Paul Miller (https://paulmillr.com)
+
+noble-hashes
+Copyright (c) 2022 Paul Miller (https://paulmillr.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Fonts distributed under the SIL Open Font License 1.1
+
+ZCOOL KuaiLe, Copyright 2018 The ZCOOL KuaiLe Project Authors
+(https://github.com/googlefonts/zcool-kuaile), licence in fonts/OFL-ZCOOLKuaiLe.txt
+
+Fredoka, Copyright 2016 The Fredoka Project Authors
+(https://github.com/hafontia/Fredoka-One), licence in fonts/OFL-Fredoka.txt
+
+Both are cut down to the characters the game shows.
