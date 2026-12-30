@@ -45,4 +45,15 @@ ZCOOL KuaiLe, Copyright 2018 The ZCOOL KuaiLe Project Authors
 Fredoka, Copyright 2016 The Fredoka Project Authors
 (https://github.com/hafontia/Fredoka-One), licence in fonts/OFL-Fredoka.txt
 
-Both are cut down to the characters the game shows.
+Chiron GoRound TC, Copyright 2025 The Chiron GoRound TC Project Authors
+(https://github.com/chiron-fonts/chiron-go-round-tc), licence in fonts/OFL-ChironGoRoundTC.txt
+
+Mochiy Pop One, Copyright 2020 The Mochiypop Project Authors
+(https://github.com/fontdasu/Mochiypop), licence in fonts/OFL-MochiyPopOne.txt
+
+Jua, Copyright 2018 The Jua Project Authors, licence in fonts/OFL-Jua.txt
+
+Baloo 2, Copyright 2019 The Baloo 2 Project Authors
+(https://github.com/EkType/Baloo2), licence in fonts/OFL-Baloo2.txt
+
+All are cut down to the characters the game shows.
