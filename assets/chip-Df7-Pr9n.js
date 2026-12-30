@@ -1,0 +1,1 @@
+function e(e){return e.backend?.device?.adapterInfo??{}}var t={intel:/^xe-/,nvidia:/^(turing|ampere|lovelace|blackwell)$/},n=({vendor:e=``,architecture:n=``})=>t[e]?.test(n)??!1;export{n,e as t};
