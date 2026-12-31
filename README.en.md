@@ -3,7 +3,7 @@
   <h1>Chopsticks Showdown</h1>
   <p>Help yourself. We're all family here.</p>
   <p>
-    <a href="https://autumnsonsweet.github.io/ChopsticksShowdown/"><b>Eat</b></a> |
+    <a href="https://autumnsonsweet.github.io/ChopsticksShowdown/"><b>Dig in!</b></a> |
     <a href="README.md">简体中文</a>
   </p>
   <br>
